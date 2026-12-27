@@ -130,7 +130,7 @@
      3. Reveal on scroll
      --------------------------------------------------------- */
   var revealTargets = document.querySelectorAll(
-    '.sec-head, .card, .service, .contact__head, .form, .about__copy > *, .toolkit, .hero__tagline'
+    '.sec-head, .card, .service, .contact__head, .form, .about__visual, .about__copy > *, .toolkit, .hero__tagline'
   );
 
   if ('IntersectionObserver' in window && !reduceMotion) {
